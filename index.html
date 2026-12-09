@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Internshipway — Cari dan lacak magang</title>
+<meta name="description" content="Internshipway: cari peluang magang dan lacak lamaran, dibuat untuk mahasiswa Indonesia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="tenun" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="brand" href="#atas">Internshipway<span>.</span></a>
+  <nav>
+    <a href="#cari">Cari</a>
+    <a href="#tracker">Tracker</a>
+    <a href="#cara">Cara pakai</a>
+  </nav>
+</header>
+
+<main id="atas">
+  <section class="hero">
+    <p class="label">Edisi Magang 2027 / Untuk mahasiswa Indonesia</p>
+    <h1>Magang<br><em>tanpa</em> nyasar.</h1>
+    <div class="hero-row">
+      <p class="lede">Temukan peluang di instansi, bank, dan konsultan. Simpan yang menarik, lalu pantau setiap lamaran dari rencana sampai hasil, di satu halaman.</p>
+      <div class="hero-cta">
+        <a class="btn red" href="#cari">Cari magang</a>
+        <a class="btn" href="#tracker">Buka tracker</a>
+      </div>
+    </div>
+    <dl class="stats">
+      <div><dt>Peluang</dt><dd id="stat-total">0</dd></div>
+      <div><dt>Disimpan</dt><dd id="stat-saved">0</dd></div>
+      <div><dt>Terkirim</dt><dd id="stat-sent">0</dd></div>
+      <div><dt>Wawancara</dt><dd id="stat-int">0</dd></div>
+    </dl>
+  </section>
+
+  <section id="cari" class="block">
+    <div class="block-head">
+      <h2>Cari</h2>
+      <p class="label"><span id="count">0</span> hasil</p>
+    </div>
+    <div class="filters">
+      <label class="search">
+        <span class="label">Kata kunci</span>
+        <input id="q" type="search" placeholder="Bank Indonesia, strategi, data…">
+      </label>
+      <div class="chips" id="sector-chips" role="group" aria-label="Sektor"></div>
+      <div class="selects">
+        <label><span class="label">Kota</span><select id="city"></select></label>
+        <label><span class="label">Mode</span>
+          <select id="mode"><option value="">Semua</option><option>Onsite</option><option>Hybrid</option></select>
+        </label>
+      </div>
+    </div>
+    <div id="grid" class="grid"></div>
+    <p class="disclaimer">Data contoh untuk memulai. Periode, syarat, dan kuota selalu berubah, jadi cek situs resmi sebelum melamar.</p>
+  </section>
+
+  <section id="tracker" class="block ash">
+    <div class="block-head">
+      <h2>Tracker</h2>
+      <p class="label">Tersimpan di browser kamu</p>
+    </div>
+    <form id="add" class="add">
+      <label><span class="label">Instansi / perusahaan</span><input name="org" required placeholder="Bank Indonesia KPw Jabar"></label>
+      <label><span class="label">Posisi</span><input name="role" placeholder="Magang DKEM"></label>
+      <label><span class="label">Deadline</span><input name="deadline" type="date"></label>
+      <button class="btn red" type="submit">Tambah</button>
+    </form>
+    <div id="board" class="board"></div>
+  </section>
+
+  <section id="cara" class="block">
+    <div class="block-head"><h2>Cara pakai</h2></div>
+    <ol class="steps">
+      <li><b>01</b><div><h3>Cari</h3><p>Pakai kata kunci dan filter sektor, kota, atau mode kerja.</p></div></li>
+      <li><b>02</b><div><h3>Simpan</h3><p>Tekan “Simpan ke tracker” pada peluang yang cocok.</p></div></li>
+      <li><b>03</b><div><h3>Pantau</h3><p>Geser status dari Rencana, Terkirim, Wawancara, sampai Hasil.</p></div></li>
+    </ol>
+  </section>
+</main>
+
+<footer>
+  <div class="tenun" aria-hidden="true"></div>
+  <p>Internshipway © 2026. Dibuat untuk mahasiswa yang mau magang dengan rapi.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
