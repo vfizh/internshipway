@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InternshipWay — Simulasi Produk</title>
+<meta name="description" content="Simulasi bagaimana InternshipWay dipakai mahasiswa, perusahaan, dan kampus setelah dikembangkan: tiga fase, dari pilot Brawijaya sampai ekosistem karier.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="sim.css">
+</head>
+<body>
+<div class="banner">Simulasi produk untuk tugas UAS Kewirausahaan. Persona Santi dan Arya adalah <b>hipotesis tim</b>, bukan hasil wawancara. Semua lowongan, angka, dan pembayaran adalah <b>contoh</b>, tidak ada transaksi nyata.</div>
+
+<header class="nav">
+  <a class="brand" href="index.html"><img src="assets/favicon.png" alt="" width="34" height="34"><span>Internship<b>Way</b></span></a>
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="#sim">Simulasi</a>
+    <a href="#fase">Fase</a>
+  </nav>
+  <a class="btn small" href="#sim">Mulai simulasi</a>
+</header>
+
+<main>
+<section class="sim-hero">
+  <p class="eyebrow">Simulasi produk</p>
+  <h1>Begini rasanya <span class="grad">memakai InternshipWay.</span></h1>
+  <p class="lead">Ikuti satu minggu Santi mencari magang, lalu lihat sisi perusahaan dan kampus. Ganti fase pengembangan untuk melihat fitur apa yang terbuka di tiap tahap.</p>
+</section>
+
+<section id="sim" class="sim">
+  <div class="controls">
+    <div class="ctl">
+      <span class="ctl-l">Fase pengembangan</span>
+      <div class="seg" id="seg-phase" role="group" aria-label="Fase">
+        <button data-p="1">1. Pilot</button><button data-p="2">2. Validasi</button><button data-p="3">3. Ekosistem</button>
+      </div>
+    </div>
+    <div class="ctl">
+      <span class="ctl-l">Masuk sebagai</span>
+      <div class="seg" id="seg-role" role="group" aria-label="Peran">
+        <button data-r="santi">Santi</button><button data-r="arya">Arya</button><button data-r="perusahaan">Perusahaan</button><button data-r="kampus">Kampus</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="stage">
+    <aside class="story" aria-label="Alur cerita">
+      <h2>Seminggu bersama Santi</h2>
+      <ol id="steps"></ol>
+      <div class="story-nav"><button class="btn ghost small" id="prev">Sebelumnya</button><button class="btn small" id="next">Berikutnya</button></div>
+    </aside>
+
+    <div class="win" aria-live="polite">
+      <div class="win-bar"><i></i><i></i><i></i><span>app.internshipway.id (simulasi)</span></div>
+      <div class="win-body">
+        <nav class="side" id="side"></nav>
+        <div class="main" id="main"></div>
+      </div>
+    </div>
+  </div>
+  <div id="narr" class="narr"></div>
+</section>
+
+<section id="fase" class="sec">
+  <h2>Tiga fase pengembangan</h2>
+  <p class="sub">Urutan mengikuti rencana bisnis: mulai kecil di satu kampus, ukur, lalu ekspansi hanya jika kriterianya terpenuhi.</p>
+  <div class="grid3">
+    <article class="card acc"><span class="tag">Fase 1</span><h3>Pilot Universitas Brawijaya</h3><p>Fitur gratis: cari magang, Destination Intelligence, roadmap persiapan. Tujuan: menguji apakah mahasiswa mau memakainya.</p></article>
+    <article class="card acc"><span class="tag">Fase 2</span><h3>Validasi monetisasi</h3><p>Tracker lamaran dan Premium Rp29.000 per bulan. Tujuan: mengukur konversi (asumsi 4%) dan churn (asumsi 12%).</p></article>
+    <article class="card acc"><span class="tag">Fase 3</span><h3>Ekosistem B2B dan kampus</h3><p>Listing berbayar Rp299.000 dan dashboard kampus. Tujuan: menutup celah LTV/CAC Premium yang baru sekitar 0,96x.</p></article>
+  </div>
+  <p class="note">Semua angka asumsi berasal dari Financial Model tim dan belum teruji di lapangan. Simulasi ini menunjukkan alur penggunaan, bukan bukti permintaan pasar.</p>
+</section>
+</main>
+
+<footer>
+  <img src="assets/favicon.png" alt="" width="26" height="26"><span>InternshipWay · Simulasi Produk · Kelompok 1 · FEB UB · 2026</span>
+  <span class="disc">Tidak ada pengguna, kontrak, pembayaran, atau testimoni nyata.</span>
+</footer>
+<script src="sim.js"></script>
+</body>
+</html>
