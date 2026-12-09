@@ -3,98 +3,158 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Internshipway — Cari dan lacak magang</title>
-<meta name="claude:search" content="Situs pencari dan pelacak magang untuk mahasiswa Indonesia. Pengunjung memfilter peluang magang berdasarkan kata kunci, sektor, kota dan mode kerja, lalu menyimpannya ke papan tracker empat kolom. Tampilan editorial brutalis hitam, putih dan merah dengan bayangan keras. Mirip job board atau kanban lamaran kerja.">
-
-<meta name="description" content="Internshipway: cari peluang magang dan lacak lamaran, dibuat untuk mahasiswa Indonesia.">
+<title>InternshipWay — Your Career Journey, Simplified (Demo Prototipe)</title>
+<meta name="description" content="Prototipe demo InternshipWay: Personal Career Operating System bagi mahasiswa Indonesia. Proyek UAS Kewirausahaan Kelompok 1, FEB UB.">
+<link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="tenun" aria-hidden="true"></div>
+<div class="banner">Prototipe demo untuk tugas UAS Kewirausahaan. Semua data lowongan, biaya kota, dan angka keuangan adalah <b>contoh/simulasi</b>, bukan data nyata.</div>
 
-<header class="top">
-  <a class="brand" href="#atas">Internshipway<span>.</span></a>
+<header class="nav">
+  <a class="brand" href="#top"><img src="assets/favicon.png" alt="" width="34" height="34"><span>Internship<b>Way</b></span></a>
   <nav>
-    <a href="#cari">Cari</a>
-    <a href="#tracker">Tracker</a>
-    <a href="#cara">Cara pakai</a>
+    <a href="#masalah">Masalah</a>
+    <a href="#demo">Demo</a>
+    <a href="#model">Model Bisnis</a>
+    <a href="#angka">Angka</a>
+    <a href="#tim">Tim</a>
   </nav>
+  <a class="btn small" href="#demo">Coba demo</a>
 </header>
 
-<main id="atas">
-  <section class="hero">
-    <p class="label">Edisi Magang 2027 / Untuk mahasiswa Indonesia</p>
-    <h1>Magang<br><em>tanpa</em> nyasar.</h1>
-    <div class="hero-row">
-      <p class="lede">Temukan peluang di instansi, bank, dan konsultan. Simpan yang menarik, lalu pantau setiap lamaran dari rencana sampai hasil, di satu halaman.</p>
-      <div class="hero-cta">
-        <a class="btn red" href="#cari">Cari magang</a>
-        <a class="btn" href="#tracker">Buka tracker</a>
-      </div>
-    </div>
-    <dl class="stats">
-      <div><dt>Peluang</dt><dd id="stat-total">0</dd></div>
-      <div><dt>Disimpan</dt><dd id="stat-saved">0</dd></div>
-      <div><dt>Terkirim</dt><dd id="stat-sent">0</dd></div>
-      <div><dt>Wawancara</dt><dd id="stat-int">0</dd></div>
-    </dl>
-  </section>
+<main id="top">
+<section class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="hero-text">
+    <p class="eyebrow">Personal Career Operating System</p>
+    <h1>Magang yang tepat, <span class="grad">tanpa tebak-tebakan.</span></h1>
+    <p class="lead">InternshipWay menggabungkan kurasi lowongan magang, roadmap persiapan, dan informasi biaya hidup kota tujuan, supaya mahasiswa memutuskan dengan data, bukan perkiraan.</p>
+    <div class="cta"><a class="btn" href="#demo">Coba demo interaktif</a><a class="btn ghost" href="#model">Lihat model bisnis</a></div>
+    <ul class="chips"><li>Freemium</li><li>Premium Rp29.000/bulan</li><li>Komunitas kampus (B2B2C)</li></ul>
+  </div>
+  <div class="hero-art"><img src="assets/logo-mark.png" alt="Logo InternshipWay"></div>
+</section>
 
-  <section id="cari" class="block">
-    <div class="block-head">
-      <h2>Cari</h2>
-      <p class="label"><span id="count">0</span> hasil</p>
-    </div>
+<section id="masalah" class="sec">
+  <h2>Masalah yang diselesaikan</h2>
+  <p class="sub">Mahasiswa perantau menanggung biaya pencarian informasi yang tinggi sebelum memutuskan magang.</p>
+  <div class="grid3">
+    <article class="card"><h3>Lowongan tersebar</h3><p>Informasi magang ada di banyak kanal dengan format berbeda-beda, sehingga pencarian memakan waktu.</p></article>
+    <article class="card"><h3>Biaya kota tidak jelas</h3><p>Uang saku sering dibandingkan tanpa melihat biaya kos, makan, dan transportasi di kota tujuan.</p></article>
+    <article class="card"><h3>Tidak tahu cara bersiap</h3><p>Persiapan CV, portofolio, dan wawancara tidak terstruktur dan tidak punya tenggat yang jelas.</p></article>
+  </div>
+  <p class="note">Dalam survei kecil UTS kelompok, 72,28% responden menyatakan magangnya tidak dibayar. Angka ini adalah hipotesis awal dari sampel kecil, bukan temuan populasi.</p>
+</section>
+
+<section id="demo" class="sec tint">
+  <h2>Demo interaktif</h2>
+  <p class="sub">Empat fitur inti dalam bentuk prototipe. Data adalah contoh.</p>
+  <div class="tabs" role="tablist">
+    <button class="tab on" data-t="cari">Cari magang</button>
+    <button class="tab" data-t="kota">Destination Intelligence</button>
+    <button class="tab" data-t="road">Roadmap persiapan</button>
+    <button class="tab" data-t="ue">Simulasi harga</button>
+  </div>
+
+  <!-- CARI -->
+  <div class="panel on" id="p-cari">
     <div class="filters">
-      <label class="search">
-        <span class="label">Kata kunci</span>
-        <input id="q" type="search" placeholder="Bank Indonesia, strategi, data…">
-      </label>
-      <div class="chips" id="sector-chips" role="group" aria-label="Sektor"></div>
-      <div class="selects">
-        <label><span class="label">Kota</span><select id="city"></select></label>
-        <label><span class="label">Mode</span>
-          <select id="mode"><option value="">Semua</option><option>Onsite</option><option>Hybrid</option></select>
-        </label>
+      <label>Semester<select id="f-sem"><option>5</option><option selected>6</option><option>7</option><option>8</option></select></label>
+      <label>Minat<select id="f-minat"><option value="">Semua</option><option>Kebijakan publik</option><option>Perbankan</option><option>Riset dan data</option><option>Pemasaran</option></select></label>
+      <label>Kota tujuan<select id="f-kota"><option value="">Semua</option><option>Malang</option><option>Jakarta</option><option>Surabaya</option><option>Remote</option></select></label>
+      <label>Uang saku min.<select id="f-gaji"><option value="0">Tidak ada</option><option value="1000000">Rp1 juta</option><option value="2000000">Rp2 juta</option><option value="3000000">Rp3 juta</option></select></label>
+    </div>
+    <div id="list" class="list"></div>
+    <p class="note">Skor kecocokan di prototipe ini dihitung dari aturan sederhana (minat, kota, semester, uang saku), bukan model pembelajaran mesin.</p>
+  </div>
+
+  <!-- KOTA -->
+  <div class="panel" id="p-kota">
+    <div class="filters">
+      <label>Bandingkan kota<select id="k-kota"><option>Malang</option><option>Jakarta</option><option>Surabaya</option><option>Bandung</option><option>Yogyakarta</option></select></label>
+      <label>Uang saku per bulan (Rp)<input id="k-gaji" type="number" value="2000000" step="100000" min="0"></label>
+      <label>Tinggal di<select id="k-tipe"><option value="kos">Kos</option><option value="rumah">Rumah / keluarga</option></select></label>
+    </div>
+    <div id="k-out" class="kota-out"></div>
+    <p class="note">Estimasi biaya adalah asumsi ilustrasi tim, bukan data resmi. Satu-satunya angka berbasis sumber adalah UMK Kota Malang 2026 (Rp3.736.101, Metro TV). Versi produk akan memakai data publik dan survei yang dilabeli per tanggal.</p>
+  </div>
+
+  <!-- ROADMAP -->
+  <div class="panel" id="p-road">
+    <div class="road-head"><div><h3>Roadmap persiapan magang</h3><p class="sub2">Centang langkah yang sudah selesai. Progres tersimpan di peramban ini.</p></div><div class="ring"><b id="r-pct">0%</b><span>selesai</span></div></div>
+    <div class="bar"><i id="r-bar"></i></div>
+    <ul id="road" class="road"></ul>
+  </div>
+
+  <!-- UE -->
+  <div class="panel" id="p-ue">
+    <div class="ue">
+      <div class="ue-in">
+        <label>Harga Premium: <b id="v-price"></b><input type="range" id="s-price" min="15000" max="49000" step="1000" value="29000"></label>
+        <label>Promo rata-rata: <b id="v-promo"></b><input type="range" id="s-promo" min="0" max="30" step="1" value="10"></label>
+        <label>Churn bulanan: <b id="v-churn"></b><input type="range" id="s-churn" min="3" max="30" step="1" value="12"></label>
+        <label>CAC per pelanggan berbayar: <b id="v-cac"></b><input type="range" id="s-cac" min="50000" max="400000" step="5000" value="202757"></label>
+        <button class="btn ghost small" id="ue-reset">Kembalikan ke Base</button>
+      </div>
+      <div class="ue-out">
+        <div class="kpi"><span>Kontribusi / bulan</span><b id="o-contrib"></b></div>
+        <div class="kpi"><span>LTV (umur = 1/churn)</span><b id="o-ltv"></b></div>
+        <div class="kpi big"><span>LTV/CAC Premium</span><b id="o-ratio"></b><em id="o-verdict"></em></div>
+        <div class="kpi"><span>Payback CAC</span><b id="o-pay"></b></div>
       </div>
     </div>
-    <div id="grid" class="grid"></div>
-    <p class="disclaimer">Data contoh untuk memulai. Periode, syarat, dan kuota selalu berubah, jadi cek situs resmi sebelum melamar.</p>
-  </section>
+    <p class="note">Meniru perhitungan sheet Unit Economics di Financial Model (biaya variabel dan payment gateway sekitar Rp2.783 per pelanggan per bulan). Pada asumsi Base, LTV/CAC Premium sekitar 0,96x: langganan B2C saja belum cukup, sehingga model bergantung pada listing B2B dan dashboard kampus.</p>
+  </div>
+</section>
 
-  <section id="tracker" class="block ash">
-    <div class="block-head">
-      <h2>Tracker</h2>
-      <p class="label">Tersimpan di browser kamu</p>
-    </div>
-    <form id="add" class="add">
-      <label><span class="label">Instansi / perusahaan</span><input name="org" required placeholder="Bank Indonesia KPw Jabar"></label>
-      <label><span class="label">Posisi</span><input name="role" placeholder="Magang DKEM"></label>
-      <label><span class="label">Deadline</span><input name="deadline" type="date"></label>
-      <button class="btn red" type="submit">Tambah</button>
-    </form>
-    <div id="board" class="board"></div>
-  </section>
+<section id="model" class="sec">
+  <h2>Model bisnis</h2>
+  <p class="sub">Tiga aliran pendapatan, dengan komunitas kampus sebagai kanal akuisisi.</p>
+  <div class="grid3">
+    <article class="card acc"><span class="tag">B2C</span><h3>Premium Rp29.000 / bulan</h3><p>Personalisasi, pengingat tenggat, dan analisis biaya kota. Dasar kurasi tetap gratis (freemium).</p></article>
+    <article class="card acc"><span class="tag">B2B</span><h3>Listing berbayar Rp299.000</h3><p>Perusahaan atau instansi mempromosikan program magang ke mahasiswa yang relevan.</p></article>
+    <article class="card acc"><span class="tag">Kampus</span><h3>Dashboard institusional</h3><p>Career center dan organisasi mahasiswa melihat data minat dan hasil magang secara agregat. Masih tahap uji coba.</p></article>
+  </div>
+  <div class="steps">
+    <div><b>1</b><p>Mulai dari satu kampus (Universitas Brawijaya) dan pilot kecil.</p></div>
+    <div><b>2</b><p>Ukur konversi, churn, dan minat membayar listing.</p></div>
+    <div><b>3</b><p>Ekspansi hanya jika kriteria lanjut terpenuhi.</p></div>
+  </div>
+</section>
 
-  <section id="cara" class="block">
-    <div class="block-head"><h2>Cara pakai</h2></div>
-    <ol class="steps">
-      <li><b>01</b><div><h3>Cari</h3><p>Pakai kata kunci dan filter sektor, kota, atau mode kerja.</p></div></li>
-      <li><b>02</b><div><h3>Simpan</h3><p>Tekan “Simpan ke tracker” pada peluang yang cocok.</p></div></li>
-      <li><b>03</b><div><h3>Pantau</h3><p>Geser status dari Rencana, Terkirim, Wawancara, sampai Hasil.</p></div></li>
-    </ol>
-  </section>
+<section id="angka" class="sec tint">
+  <h2>Proyeksi keuangan (simulasi)</h2>
+  <p class="sub">Empat skenario dari Financial Model 36 bulan, modal awal Lean Launch Rp100 juta.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Metrik</th><th>Konservatif</th><th>Base</th><th>Agresif</th><th>Stress</th></tr></thead>
+    <tbody>
+      <tr><td>Pendapatan tahun 3 (Rp juta)</td><td>30,3</td><td><b>143,9</b></td><td>678,6</td><td>1,9</td></tr>
+      <tr><td>Kas minimum 36 bulan (Rp juta)</td><td>-123,9</td><td><b>14,6</b></td><td>57,8</td><td>-157,1</td></tr>
+      <tr><td>Dana tambahan dibutuhkan (Rp juta)</td><td>138,9</td><td><b>0,0</b></td><td>0,0</td><td>172,1</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Hasil sangat bergantung pada konversi, churn, dan monetisasi B2B yang belum teruji. Pada Base, modal Rp100 juta nyaris habis (kas minimum sekitar Rp14,6 juta), sehingga validasi pilot adalah prasyarat ekspansi.</p>
+</section>
+
+<section id="tim" class="sec">
+  <h2>Tim</h2>
+  <p class="sub">Kelompok 1, UAS Kewirausahaan, Program Studi Ekonomi Pembangunan, FEB Universitas Brawijaya.</p>
+  <ul class="team">
+    <li>Hafizh Ahmad Maushul</li><li>Fitrah Anggitia Putra</li><li>Radika Abyan Kamil</li><li>Abdul Aziz Mukhsin</li><li>Muhammad Dzaky</li>
+  </ul>
+  <p class="note">Dosen pengampu: Dr. Ana Sofia Aryati, SE., M.M.</p>
+  <details class="brand"><summary>Identitas merek</summary><img src="assets/brand-board.png" alt="Papan identitas merek InternshipWay"></details>
+</section>
 </main>
 
 <footer>
-  <div class="tenun" aria-hidden="true"></div>
-  <p>Internshipway © 2026. Dibuat untuk mahasiswa yang mau magang dengan rapi.</p>
+  <img src="assets/favicon.png" alt="" width="26" height="26"><span>InternshipWay · Final Business Plan · Kelompok 1 · FEB UB · 2026</span>
+  <span class="disc">Situs ini adalah prototipe demo. Tidak ada pengguna, kontrak, atau testimoni nyata.</span>
 </footer>
-
-<script src="data.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

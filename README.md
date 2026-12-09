@@ -1,16 +1,16 @@
-# Internshipway
+# InternshipWay
 
-Cari dan lacak magang untuk mahasiswa Indonesia. Situs statis (HTML/CSS/JS), tanpa backend. Data tracker tersimpan di localStorage browser.
+Prototipe demo **InternshipWay: Your Career Journey, Simplified**, Personal Career Operating System untuk mahasiswa Indonesia.
+Proyek UAS Kewirausahaan, Kelompok 1, Program Studi Ekonomi Pembangunan, FEB Universitas Brawijaya.
 
-## Fitur
-- Cari peluang magang: kata kunci, sektor, kota, mode kerja
-- Simpan peluang ke tracker (Rencana, Terkirim, Wawancara, Hasil) dengan deadline
-- Tambah lamaran manual
+> Semua data lowongan, biaya kota, dan angka keuangan di prototipe ini adalah contoh/simulasi, bukan data nyata.
+
+## Isi demo
+- Cari magang (skor kecocokan dari aturan sederhana)
+- Destination Intelligence (perbandingan biaya kota)
+- Roadmap persiapan magang (progres tersimpan di browser)
+- Simulasi harga dan unit economics (LTV/CAC)
+- Model bisnis dan proyeksi keuangan 4 skenario
 
 ## Jalankan
-Buka `index.html` di browser, atau aktifkan GitHub Pages (Settings, Pages, branch `main`, folder root).
-
-## Edit data
-Daftar peluang ada di `data.js`. Detail di sana hanya contoh: verifikasi di situs resmi sebelum melamar.
-
-Spesifikasi desain ada di `DESIGN.md`.
+Situs statis. Buka `index.html` di browser, atau aktifkan GitHub Pages (Settings, Pages, branch `main`, folder root).
